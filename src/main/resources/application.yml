@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: auth-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/authdb
+    username: authuser
+    password: authpass
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  jwt:
+    secret: lbUKhr/4tm+w5BuMUSkVpgJtQI5fZs9uCnv2ICV24rFFwKdUN324FUWxzvY+0XAMAaWnpAyNDKo5aIty2Jvd6g==
+    expiration: 1800000 # 30 min en ms
